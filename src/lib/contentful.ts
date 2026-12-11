@@ -65,7 +65,7 @@ const month = (iso?: string) =>
 
 export async function getCmsData(): Promise<CmsData> {
   const [projects, experience, stacks] = await Promise.all([
-    getEntries<Record<string, string>>('projectInfo', 'sys.createdAt'),
+    getEntries<Record<string, string>>('projectInfo', '-sys.updatedAt'),
     getEntries<Record<string, string>>('devEperienences', '-fields.starting'),
     getEntries<Record<string, string>>('techStack', 'sys.createdAt'),
   ]);

@@ -17,13 +17,12 @@ type Project = {
 
 const fallbackProjects: Project[] = [
   {
-    name: 'Trello Clone',
-    desc: 'A Trello clone built in a pair as a challenge: UI, extra features and board logic with drag-and-drop.',
-    tech: ['TypeScript', 'React', 'GraphQL', 'RestDB', 'styled-components', 'react-beautiful-dnd'],
-    live: 'https://trello-clone-side-project.herokuapp.com/',
-    repo: 'https://github.com/trello-clone/trello-clone-client',
-    img: 'https://i.imgur.com/D8bywz1.gif',
-    color: accent.blue,
+    name: 'LendFlow',
+    desc: 'Digital lending app built as an end-to-end business analysis and fullstack project around Vietnamese lending and data-protection rules: loan calculator, document upload, role-based review workflow, human-only decisions and an append-only audit log.',
+    tech: ['Next.js', 'TypeScript', 'FastAPI', 'Python', 'PostgreSQL', 'JWT & RBAC', 'Docker', 'GitHub Actions'],
+    live: 'https://lendflow-web.onrender.com',
+    repo: 'https://github.com/primofin/lendflow',
+    color: accent.cyan,
   },
   {
     name: 'Amour Microservices',
@@ -32,6 +31,15 @@ const fallbackProjects: Project[] = [
     repo: 'https://github.com/primofin/amour-microservices',
     img: 'https://raw.githubusercontent.com/primofin/amour-microservices/main/docs/media/demo.gif',
     color: accent.violet,
+  },
+  {
+    name: 'Trello Clone',
+    desc: 'A Trello clone built in a pair as a challenge: UI, extra features and board logic with drag-and-drop.',
+    tech: ['TypeScript', 'React', 'GraphQL', 'RestDB', 'styled-components', 'react-beautiful-dnd'],
+    live: 'https://trello-clone-side-project.herokuapp.com/',
+    repo: 'https://github.com/trello-clone/trello-clone-client',
+    img: 'https://i.imgur.com/D8bywz1.gif',
+    color: accent.blue,
   },
   {
     name: 'Cloudhome',
@@ -67,7 +75,7 @@ export default function ProjectShowcase({ cmsProjects }: { cmsProjects?: CmsProj
       <Box
         sx={{
           display: 'grid',
-          gridTemplateColumns: { xs: '1fr', md: 'repeat(3, 1fr)' },
+          gridTemplateColumns: { xs: '1fr', md: projects.length % 3 === 0 ? 'repeat(3, 1fr)' : 'repeat(2, 1fr)' },
           gap: 3,
         }}
       >

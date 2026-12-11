@@ -100,6 +100,10 @@ const projects = [
     stack: 'React, Node.js, TypeScript, MongoDB, Docker, Traefik, Stripe',
   },
   {
+    name: 'LendFlow',
+    stack: 'Next.js, TypeScript, FastAPI, PostgreSQL, JWT & RBAC',
+  },
+  {
     name: 'Trello Clone',
     stack: 'TypeScript, React, GraphQL, styled-components',
   },
