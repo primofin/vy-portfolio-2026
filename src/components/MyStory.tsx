@@ -46,7 +46,7 @@ export default function MyStory() {
             }
           />
           <Typography color='text.secondary' sx={{ fontSize: '1.1rem', lineHeight: 1.75 }}>
-            Software engineer with over 4 years of experience across
+            Software engineer with over 5 years of experience across
             frontend and full-stack work. B.Eng. in Information Technology from
             Metropolia University of Applied Sciences, AWS Certified Cloud
             Practitioner.
