@@ -79,7 +79,8 @@ export async function getCmsData(): Promise<CmsData> {
         tech: split(p.tech),
         live: p.url,
         repo: p.repo,
-        img: p.imgs,
+        // `imgs` is an Array<Symbol> in the content type; older entries stored a bare string.
+        img: Array.isArray(p.imgs) ? p.imgs[0] : p.imgs,
       })) ?? null,
     experience: experience?.map((e) => ({
       role: e.jobTitle,

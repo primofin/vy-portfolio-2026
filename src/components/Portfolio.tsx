@@ -26,12 +26,11 @@ const fallbackProjects: Project[] = [
     color: accent.blue,
   },
   {
-    name: 'Amour E-commerce',
-    desc: 'Full-stack CRUD shop with auth, local storage and Redux state. Front end and back end built solo.',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js', 'TypeScript', 'Redux', 'Google OAuth 2.0', 'Passport.js'],
-    live: 'https://ecommerce-app-client.herokuapp.com/',
-    repo: 'https://github.com/vynmetropolia/ecommerce-app-client',
-    img: 'https://i.imgur.com/GgXtf1z.gif',
+    name: 'Amour Microservices',
+    desc: 'Containerised e-commerce platform: React storefront plus user, product, cart, order and notification services behind a Traefik gateway, with Stripe checkout and one MongoDB database per service.',
+    tech: ['TypeScript', 'React', 'Node.js', 'Express', 'MongoDB', 'Docker', 'Traefik', 'Stripe', 'GitHub Actions'],
+    repo: 'https://github.com/primofin/amour-microservices',
+    img: 'https://raw.githubusercontent.com/primofin/amour-microservices/main/docs/media/demo.gif',
     color: accent.violet,
   },
   {

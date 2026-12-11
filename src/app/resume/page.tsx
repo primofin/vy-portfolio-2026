@@ -96,8 +96,8 @@ const skills = [
 
 const projects = [
   {
-    name: 'Amour E-Commerce',
-    stack: 'MERN, TypeScript, Redux, Google OAuth 2.0, Passport.js',
+    name: 'Amour Microservices',
+    stack: 'React, Node.js, TypeScript, MongoDB, Docker, Traefik, Stripe',
   },
   {
     name: 'Trello Clone',
@@ -172,7 +172,7 @@ export default function ResumePage() {
               <Typography
                 sx={{ mt: 1.5, fontSize: '1.3rem', color: 'text.secondary' }}
               >
-                Software Engineer · 4+ years in frontend &amp; full-stack
+                Software Engineer · 5+ years in frontend &amp; full-stack
               </Typography>
             </Box>
             <Button
